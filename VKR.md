@@ -20,6 +20,5 @@ A0. Продажа товара
 ![А0](https://user-images.githubusercontent.com/55622789/69409217-89796800-0d19-11ea-92a2-cfc32677e505.PNG)
 
 
+![А1](https://user-images.githubusercontent.com/55622789/69409253-9a29de00-0d19-11ea-9e8c-e1d56ccb9680.PNG)
 
-
-![А1](https://user-images.githubusercontent.com/55622789/69407161-ede5f880-0d14-11ea-9474-7989fa41d1bf.PNG)
