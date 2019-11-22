@@ -1,3 +1,4 @@
+[Курсовая работа по дисциплине "Проектирование информационных систем"](https://github.com/IskenderovaLorena/IskenderovaLorena.github.io/wiki/VKR)Курсовая работа по дисциплине "Проектирование информационных систем"
 # Разработка диаграмм в RAMUS
 ![А0](https://user-images.githubusercontent.com/55622789/69407352-5b922480-0d15-11ea-81b1-1f492eafb8fe.PNG)
 
