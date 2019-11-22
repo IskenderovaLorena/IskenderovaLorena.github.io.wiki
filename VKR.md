@@ -17,7 +17,7 @@ A0. Продажа товара
 
 Точка зрения: Владелец магазина
 
-![А0](https://user-images.githubusercontent.com/55622789/69407352-5b922480-0d15-11ea-81b1-1f492eafb8fe.PNG)
+![А0](https://user-images.githubusercontent.com/55622789/69409217-89796800-0d19-11ea-92a2-cfc32677e505.PNG)
 
 
 
