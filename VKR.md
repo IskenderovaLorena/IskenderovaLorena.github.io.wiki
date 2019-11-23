@@ -27,5 +27,5 @@ A0. Продажа товара
 
 
 
-[Декомпозиция блока A33]
-https://raw.githubusercontent.com/IskenderovaLorena/IskenderovaLorena.github.io/master/03_A3.jpg
+Декомпозиция блока A33
+![03_A3](https://user-images.githubusercontent.com/55622789/69485029-5b944080-0e4b-11ea-9d76-5c46be0957c3.jpg)
