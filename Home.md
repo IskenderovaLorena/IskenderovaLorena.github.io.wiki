@@ -13,6 +13,3 @@
 
 
 
-Ветка А3 (png)
-
-![03_A3](https://user-images.githubusercontent.com/55622789/69476608-0b869100-0ded-11ea-97eb-085750e66ae8.jpg)
