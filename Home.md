@@ -3,12 +3,14 @@
 
 Ветка А0 (png)
 
-![01_A0](https://user-images.githubusercontent.com/55622789/69476794-8e105000-0def-11ea-9a45-669eb0a07b59.jpg)
+![01_A0](https://user-images.githubusercontent.com/55622789/69477322-f2cea900-0df5-11ea-8bbd-ce3335811ee7.jpg)
+
 
 
 Ветка А0 (png)
 
-![02_A0](https://user-images.githubusercontent.com/55622789/69476802-99fc1200-0def-11ea-984a-ee99a5c0e138.jpg)
+![02_A0](https://user-images.githubusercontent.com/55622789/69477329-01b55b80-0df6-11ea-9ff0-057caebe225d.jpg)
+
 
 
 
