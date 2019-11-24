@@ -23,7 +23,7 @@ A0. Продажа товара
 
 
 Диаграмма верхнего уровня
-![02_A0](https://user-images.githubusercontent.com/55622789/69477399-f6aefb00-0df6-11ea-83b6-b534e40e586a.jpg)
+![02_A0](https://user-images.githubusercontent.com/55622789/69491910-b14d0500-0eac-11ea-8f01-525629871f38.jpg)
 
 
 
