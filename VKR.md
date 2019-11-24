@@ -28,4 +28,4 @@ A0. Продажа товара
 
 
 Декомпозиция блока A33
-![03_A3](https://user-images.githubusercontent.com/55622789/69485029-5b944080-0e4b-11ea-9d76-5c46be0957c3.jpg)
+![03_A3](https://user-images.githubusercontent.com/55622789/69491797-16076000-0eab-11ea-9009-b64e6b92fd38.jpg)
