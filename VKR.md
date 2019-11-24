@@ -31,3 +31,7 @@ A0. Продажа товара
 
 Декомпозиция блока A33
 ![03_A3](https://user-images.githubusercontent.com/55622789/69492071-5ae0c600-0eae-11ea-95b8-87e3689e5196.jpg)
+
+DFD
+Ветка А32 (png)
+![04_A34](https://user-images.githubusercontent.com/55622789/69494899-ee77be00-0ed1-11ea-9040-8e6a817b77e0.jpg)
