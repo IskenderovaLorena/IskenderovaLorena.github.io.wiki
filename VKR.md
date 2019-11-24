@@ -23,9 +23,11 @@ A0. Продажа товара
 
 
 Диаграмма верхнего уровня
-![02_A0](https://user-images.githubusercontent.com/55622789/69491910-b14d0500-0eac-11ea-8f01-525629871f38.jpg)
+
+![02_A0](https://user-images.githubusercontent.com/55622789/69492069-54524e80-0eae-11ea-8a4d-43c7ffbf8a94.jpg)
+
 
 
 
 Декомпозиция блока A33
-![03_A3](https://user-images.githubusercontent.com/55622789/69491797-16076000-0eab-11ea-9009-b64e6b92fd38.jpg)
+![03_A3](https://user-images.githubusercontent.com/55622789/69492071-5ae0c600-0eae-11ea-95b8-87e3689e5196.jpg)
