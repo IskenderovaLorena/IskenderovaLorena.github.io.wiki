@@ -23,4 +23,6 @@
 ![04_A34](https://user-images.githubusercontent.com/55622789/69494899-ee77be00-0ed1-11ea-9040-8e6a817b77e0.jpg)
 Ветка A4 (png)
 
+![05_A4](https://user-images.githubusercontent.com/55622789/70142137-9eef7a00-16a9-11ea-9f41-f5758fbdbd9a.jpg)
+
 
