@@ -51,8 +51,7 @@ A0. Продажа товара
 
 Декомпозиция блока А4 "Тестирование работы магазина "
 
-![06_A4](https://user-images.githubusercontent.com/55622789/70336996-4bbd2900-185b-11ea-9e12-3ef646d59aaa.jpg)
-
+![06_A4](https://user-images.githubusercontent.com/55622789/70353057-8fc12580-187d-11ea-820d-95deaf219f01.jpg)
 
 
 Декомпозиция блока А41 "Создание информационной базы  "
@@ -72,4 +71,4 @@ A0. Продажа товара
 
 Декомпозиция блока А44 "Исправление ошибок" 
 
-![10_A44](https://user-images.githubusercontent.com/55622789/70345268-af9c1d80-186c-11ea-93ba-42d3367131f6.jpg)
+![10_A44](https://user-images.githubusercontent.com/55622789/70352984-6902ef00-187d-11ea-9bff-ed20600d14da.jpg)
