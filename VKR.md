@@ -72,4 +72,4 @@ A0. Продажа товара
 
 Декомпозиция блока А44 "Исправление ошибок" 
 
-![10_A44](https://user-images.githubusercontent.com/55622789/70337730-bb7fe380-185c-11ea-9dec-015eb25fde48.jpg)
+![10_A44](https://user-images.githubusercontent.com/55622789/70345268-af9c1d80-186c-11ea-93ba-42d3367131f6.jpg)
