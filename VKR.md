@@ -21,7 +21,7 @@ A0. Продажа товара
 
 Ветка А0 (png)
 
-![01_A0](https://user-images.githubusercontent.com/55622789/70335911-47900c00-1859-11ea-9e86-54133fe5fdf4.jpg)
+![01_A0](https://user-images.githubusercontent.com/55622789/70387183-dbc1b680-19b2-11ea-84fd-47542a4fc8bb.jpg)
 
 
 
@@ -29,16 +29,19 @@ A0. Продажа товара
 
 Ветка А0 (png)
 
-![02_A0](https://user-images.githubusercontent.com/55622789/70335925-52e33780-1859-11ea-81e9-7f2d85b9e0e8.jpg)
+![02_A0](https://user-images.githubusercontent.com/55622789/70387186-e5e3b500-19b2-11ea-94ad-5f46eefad52e.jpg)
 
-Декомпозиция блока А1 "Определение графика работы магазина"
 
-![03_A1](https://user-images.githubusercontent.com/55622789/70335948-5c6c9f80-1859-11ea-9868-72148a273b3c.jpg)
+
+Декомпозиция блока А1 "Определение правил  работы магазина"
+
+![03_A1](https://user-images.githubusercontent.com/55622789/70387189-ef6d1d00-19b2-11ea-8f81-dd40bb14b1b1.jpg)
 
 
 Декомпозиция блока А3 "Подключение автоматизированной системы к магазину "
 
-![04_A3](https://user-images.githubusercontent.com/55622789/70336951-35af6880-185b-11ea-8992-930cabea34b8.jpg)
+![04_A3](https://user-images.githubusercontent.com/55622789/70387194-fd22a280-19b2-11ea-970c-30fc3b20af48.jpg)
+
 
 
 
@@ -55,30 +58,6 @@ A0. Продажа товара
 
 Декомпозиция блока А34 "Сборка и включение сети "
 
-![05_A34](https://user-images.githubusercontent.com/55622789/70336979-42cc5780-185b-11ea-87c5-e4ec61801c0f.jpg)
+![05_A34](https://user-images.githubusercontent.com/55622789/70387196-04e24700-19b3-11ea-970c-6e0ac1a9af9c.jpg)
 
 
-
-Декомпозиция блока А4 "Тестирование работы магазина "
-
-![06_A4](https://user-images.githubusercontent.com/55622789/70353057-8fc12580-187d-11ea-820d-95deaf219f01.jpg)
-
-
-Декомпозиция блока А41 "Создание информационной базы  "
-
-![07_A41](https://user-images.githubusercontent.com/55622789/70337063-67c0ca80-185b-11ea-995c-8f36ae1d177a.jpg)
-
-
-
-Декомпозиция блока А42 "Тестирование  "
-
-![08_A42](https://user-images.githubusercontent.com/55622789/70337154-9474e200-185b-11ea-8ba1-22c8ec4a4040.jpg)
-
-
-Декомпозиция блока А43 "Выявление ошибок  "
-
-![09_A43](https://user-images.githubusercontent.com/55622789/70337460-398fba80-185c-11ea-8e07-a862fb1be31a.jpg)
-
-Декомпозиция блока А44 "Исправление ошибок" 
-
-![10_A44](https://user-images.githubusercontent.com/55622789/70352984-6902ef00-187d-11ea-9bff-ed20600d14da.jpg)
