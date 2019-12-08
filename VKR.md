@@ -42,6 +42,9 @@ A0. Продажа товара
 
 ![04_A3](https://user-images.githubusercontent.com/55622789/70387194-fd22a280-19b2-11ea-970c-30fc3b20af48.jpg)
 
+* Декомпозиция блока А4 "работ магазина"
+
+![06_A4](https://user-images.githubusercontent.com/55622789/70393230-00408180-19f9-11ea-8237-3b56ed1dba2f.jpg)
 
 
 
