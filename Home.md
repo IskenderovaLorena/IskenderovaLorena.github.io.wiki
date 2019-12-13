@@ -22,18 +22,20 @@ A0. Продажа товара
 Создание контекстной диаграммы и диаграммы уровня A0 c 4 блоками
 
 
-![70335911-47900c00-1859-11ea-9e86-54133fe5fdf4](https://user-images.githubusercontent.com/55622789/70774028-1b5d1980-1d8a-11ea-9621-bffe90e8c2fe.jpg)
+![01_A0](https://user-images.githubusercontent.com/55622789/70819582-a3254100-1de7-11ea-9e91-0b28c3752b70.jpg)
+
 
 
 * Декомпозиция блока А1 "Определение графика работы магазина"
 
-![70335925-52e33780-1859-11ea-81e9-7f2d85b9e0e8](https://user-images.githubusercontent.com/55622789/70774067-392a7e80-1d8a-11ea-9500-9d3a1d946ca8.jpg)
+![02_A0](https://user-images.githubusercontent.com/55622789/70819611-b506e400-1de7-11ea-94a5-f4096cb74d66.jpg)
 
 
 
-* Декомпозиция блока А3 "Подключение автоматизированной системы к магазину "
 
-![70336951-35af6880-185b-11ea-8992-930cabea34b8](https://user-images.githubusercontent.com/55622789/70774108-565f4d00-1d8a-11ea-8c06-99a4fbd601ef.jpg)
+* Декомпозиция блока А3 "Настройка системы магазина"
+
+![05_A3](https://user-images.githubusercontent.com/55622789/70819766-14fd8a80-1de8-11ea-9ac6-bf9791854423.jpg)
 
 
 ##  Лабораторная 5
@@ -44,30 +46,33 @@ A0. Продажа товара
 
 
 
-* Декомпозиция блока А34 "Сборка и включение сети "
+* Декомпозиция блока А34 "Обеспечение инфраструктурой "
 
-![70336979-42cc5780-185b-11ea-87c5-e4ec61801c0f](https://user-images.githubusercontent.com/55622789/70774159-768f0c00-1d8a-11ea-947f-dc275ba0fdc5.jpg)
+![06_A31](https://user-images.githubusercontent.com/55622789/70820054-c13f7100-1de8-11ea-967e-665dd42ea6cf.jpg)
+
+
+
+
+
+* Декомпозиция блока А34 "Подключение и настройка автоматизированной системы "
+
+![07_A34](https://user-images.githubusercontent.com/55622789/70820194-209d8100-1de9-11ea-9225-c7c0b772edfe.jpg)
+
 
 
 
 
 * Декомпозиция блока А4 "Тестирование работы магазина "
 
-![70353057-8fc12580-187d-11ea-820d-95deaf219f01](https://user-images.githubusercontent.com/55622789/70774172-827ace00-1d8a-11ea-8f7c-c08e24ef994a.jpg)
+![08_A4](https://user-images.githubusercontent.com/55622789/70820270-4dea2f00-1de9-11ea-84c9-30bf89930c9d.jpg)
 
 
 
 
-* Декомпозиция блока А41 "Создание информационной базы  "
+* Декомпозиция блока А41 "Настройка 1С  "
 
-![70337063-67c0ca80-185b-11ea-995c-8f36ae1d177a](https://user-images.githubusercontent.com/55622789/70774192-8f97bd00-1d8a-11ea-8df5-0f0a602d6100.jpg)
+![09_A41](https://user-images.githubusercontent.com/55622789/70820372-90137080-1de9-11ea-8587-4f946129f992.jpg)
 
-
-
-
-* Декомпозиция блока А42 "Тестирование  "
-
-![70337154-9474e200-185b-11ea-8ba1-22c8ec4a4040](https://user-images.githubusercontent.com/55622789/70774213-9faf9c80-1d8a-11ea-9447-06ecc8f5117e.jpg)
 
 
 
