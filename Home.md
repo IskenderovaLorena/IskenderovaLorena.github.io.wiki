@@ -98,4 +98,5 @@ A0. Продажа товара
 
 * Завершение идентификации всех модулей:
 
-![image](https://user-images.githubusercontent.com/55622789/70819143-81778a00-1de6-11ea-82e6-8db3c285ef18.png)
+![image](https://user-images.githubusercontent.com/55622789/70821372-fa2d1500-1deb-11ea-83e1-b0fa8c76ab0d.png)
+
