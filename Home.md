@@ -25,47 +25,56 @@ A0. Продажа товара
 
 Ветка А0 (png)
 
-![02_A0](https://user-images.githubusercontent.com/55622789/70335925-52e33780-1859-11ea-81e9-7f2d85b9e0e8.jpg)
+![70335911-47900c00-1859-11ea-9e86-54133fe5fdf4](https://user-images.githubusercontent.com/55622789/70774028-1b5d1980-1d8a-11ea-9621-bffe90e8c2fe.jpg)
+
 
 Декомпозиция блока А1 "Определение графика работы магазина"
 
-![03_A1](https://user-images.githubusercontent.com/55622789/70335948-5c6c9f80-1859-11ea-9868-72148a273b3c.jpg)
+![70335925-52e33780-1859-11ea-81e9-7f2d85b9e0e8](https://user-images.githubusercontent.com/55622789/70774067-392a7e80-1d8a-11ea-9500-9d3a1d946ca8.jpg)
+
 
 
 Декомпозиция блока А3 "Подключение автоматизированной системы к магазину "
 
-![04_A3](https://user-images.githubusercontent.com/55622789/70336951-35af6880-185b-11ea-8992-930cabea34b8.jpg)
+![70336951-35af6880-185b-11ea-8992-930cabea34b8](https://user-images.githubusercontent.com/55622789/70774108-565f4d00-1d8a-11ea-8c06-99a4fbd601ef.jpg)
+
 
 
 
 
 Декомпозиция блока А34 "Сборка и включение сети "
 
-![05_A34](https://user-images.githubusercontent.com/55622789/70336979-42cc5780-185b-11ea-87c5-e4ec61801c0f.jpg)
+![70336979-42cc5780-185b-11ea-87c5-e4ec61801c0f](https://user-images.githubusercontent.com/55622789/70774159-768f0c00-1d8a-11ea-947f-dc275ba0fdc5.jpg)
+
 
 
 
 Декомпозиция блока А4 "Тестирование работы магазина "
 
-![06_A4](https://user-images.githubusercontent.com/55622789/70336996-4bbd2900-185b-11ea-9e12-3ef646d59aaa.jpg)
+![70353057-8fc12580-187d-11ea-820d-95deaf219f01](https://user-images.githubusercontent.com/55622789/70774172-827ace00-1d8a-11ea-8f7c-c08e24ef994a.jpg)
+
 
 
 
 Декомпозиция блока А41 "Создание информационной базы  "
 
-![07_A41](https://user-images.githubusercontent.com/55622789/70337063-67c0ca80-185b-11ea-995c-8f36ae1d177a.jpg)
+![70337063-67c0ca80-185b-11ea-995c-8f36ae1d177a](https://user-images.githubusercontent.com/55622789/70774192-8f97bd00-1d8a-11ea-8df5-0f0a602d6100.jpg)
+
 
 
 
 Декомпозиция блока А42 "Тестирование  "
 
-![08_A42](https://user-images.githubusercontent.com/55622789/70337154-9474e200-185b-11ea-8ba1-22c8ec4a4040.jpg)
+![70337154-9474e200-185b-11ea-8ba1-22c8ec4a4040](https://user-images.githubusercontent.com/55622789/70774213-9faf9c80-1d8a-11ea-9447-06ecc8f5117e.jpg)
+
 
 
 Декомпозиция блока А43 "Выявление ошибок  "
 
-![09_A43](https://user-images.githubusercontent.com/55622789/70337460-398fba80-185c-11ea-8e07-a862fb1be31a.jpg)
+![70337460-398fba80-185c-11ea-8e07-a862fb1be31a](https://user-images.githubusercontent.com/55622789/70774250-b48c3000-1d8a-11ea-9551-3688d96d46d6.jpg)
+
 
 Декомпозиция блока А44 "Исправление ошибок" 
 
-![10_A44](https://user-images.githubusercontent.com/55622789/70337730-bb7fe380-185c-11ea-9dec-015eb25fde48.jpg)
+![70352984-6902ef00-187d-11ea-9bff-ed20600d14da](https://user-images.githubusercontent.com/55622789/70774265-be159800-1d8a-11ea-9f78-6bceea09ffff.jpg)
+
