@@ -96,7 +96,7 @@ A0. Продажа товара
 ![image](https://user-images.githubusercontent.com/55622789/70817356-73c00580-1de2-11ea-8636-acb15a3c6014.png)
 
 
-* Завершение идентификации всех модулей:
+* Завершение идентификации всех модулей путём построения ERD для всех модулей
 
 ![image](https://user-images.githubusercontent.com/55622789/70821372-fa2d1500-1deb-11ea-83e1-b0fa8c76ab0d.png)
 
