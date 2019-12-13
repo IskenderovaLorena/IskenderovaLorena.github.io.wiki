@@ -87,3 +87,5 @@ A0. Продажа товара
 
 
 Завершение идентификации всех ролей:
+
+![image](https://user-images.githubusercontent.com/55622789/70817356-73c00580-1de2-11ea-8636-acb15a3c6014.png)
