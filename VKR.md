@@ -83,7 +83,8 @@ A0. Продажа товара
 
 * Декомпозиция блока А44 "Исправление ошибок" 
 
-![70352984-6902ef00-187d-11ea-9bff-ed20600d14da](https://user-images.githubusercontent.com/55622789/70774265-be159800-1d8a-11ea-9f78-6bceea09ffff.jpg)
+![11_A44](https://user-images.githubusercontent.com/55622789/71036640-22d84600-212f-11ea-9cae-c6341a88c85e.jpg)
+
 
 ## Лабораторная работа №6
 * Завершение идентификации всех потоков:
