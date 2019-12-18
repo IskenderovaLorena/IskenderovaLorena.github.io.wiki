@@ -101,3 +101,6 @@ A0. Продажа товара
 
 ![image](https://user-images.githubusercontent.com/55622789/70821372-fa2d1500-1deb-11ea-83e1-b0fa8c76ab0d.png)
 
+
+
+[КурсоваяРабота.docx](https://github.com/IskenderovaLorena/IskenderovaLorena.github.io/files/3980688/default.docx)
