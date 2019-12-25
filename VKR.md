@@ -78,12 +78,13 @@ A0. Продажа товара
 
 * Декомпозиция блока А43 "Выявление ошибок  "
 
-![70337460-398fba80-185c-11ea-8e07-a862fb1be31a](https://user-images.githubusercontent.com/55622789/70774250-b48c3000-1d8a-11ea-9551-3688d96d46d6.jpg)
+![10_A43](https://user-images.githubusercontent.com/55622789/71441794-11d19b00-2714-11ea-8355-14667faa50da.jpg)
+
 
 
 * Декомпозиция блока А44 "Исправление ошибок" 
 
-![11_A44](https://user-images.githubusercontent.com/55622789/71036640-22d84600-212f-11ea-9cae-c6341a88c85e.jpg)
+![11_A44](https://user-images.githubusercontent.com/55622789/71441819-2d3ca600-2714-11ea-8399-6c74523c66c7.jpg)
 
 
 ## Лабораторная работа №6
