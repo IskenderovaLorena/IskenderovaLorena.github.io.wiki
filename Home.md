@@ -78,7 +78,8 @@ A0. Продажа товара
 
 * Декомпозиция блока А43 "Выявление ошибок  "
 
-![10_A43](https://user-images.githubusercontent.com/55622789/71036781-62069700-212f-11ea-804f-0a6789979aa4.jpg)
+![10_A43](https://user-images.githubusercontent.com/55622789/71441794-11d19b00-2714-11ea-8355-14667faa50da.jpg)
+
 
 
 
