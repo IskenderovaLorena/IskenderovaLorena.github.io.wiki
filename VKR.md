@@ -101,3 +101,7 @@ A0. Продажа товара
 
 ![image](https://user-images.githubusercontent.com/55622789/70821372-fa2d1500-1deb-11ea-83e1-b0fa8c76ab0d.png)
 
+![image](https://user-images.githubusercontent.com/55622789/71438262-0b3c2700-2706-11ea-9485-956434a7d005.png)
+
+![image](https://user-images.githubusercontent.com/55622789/71438275-227b1480-2706-11ea-9c44-1d1ca985d44b.png)
+
